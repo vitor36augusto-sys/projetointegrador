@@ -1,0 +1,92 @@
+REGISTRO REAL DE EXECUCAO ASSISTIDA
+Execucao pelo assistente via subprocesso local, em copia da base do usuario.
+Este arquivo e uma transcricao textual; nao e captura de tela.
+Inicio da sessao: 2026-11-22T17:59:50-03:00
+Comando: "C:\Program Files\Python313\python.exe" Projeto_Integrador\sistema.py --arquivo Projeto_Integrador\testes\evidencias\execucao_assistida_2026-11-22\base_execucao.csv
+Codigo de saida: 0
+
+ENTRADAS ENVIADAS, EM ORDEM (linha vazia identificada):
+1: 9
+2: 9
+3: 2
+4: 0
+
+SAIDA REAL DO PROGRAMA:
+Arquivo de dados: Projeto_Integrador\testes\evidencias\execucao_assistida_2026-11-22\base_execucao.csv
+3 solicitação(ões) carregada(s).
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: 3 solicitação(ões) recarregada(s).
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: 3 solicitação(ões) recarregada(s).
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: Código: 30 | Data: 21/11/2026 | Categoria: Informática
+Prioridade: Alta | Status: Pendente | Valor: R$ 150,00
+Descrição: Instalar impressora no setor
+------------------------------------------------------------
+Código: 10 | Data: 20/11/2026 | Categoria: Manutenção
+Prioridade: Baixa | Status: Concluído | Valor: R$ 82,00
+Descrição: Trocar lâmpada da sala
+------------------------------------------------------------
+Código: 20 | Data: 19/11/2026 | Categoria: Informática
+Prioridade: Média | Status: Em andamento | Valor: R$ 0,00
+Descrição: Revisar conexão do ambiente
+------------------------------------------------------------
+Total de solicitações: 3
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: Programa encerrado. As alterações confirmadas foram salvas.

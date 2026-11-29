@@ -1,0 +1,48 @@
+REGISTRO REAL DE EXECUCAO ASSISTIDA
+Execucao pelo assistente via subprocesso local, em copia da base do usuario.
+Este arquivo e uma transcricao textual; nao e captura de tela.
+Inicio da sessao: 2026-11-22T17:59:50-03:00
+Comando: "C:\Program Files\Python313\python.exe" Projeto_Integrador\sistema.py --arquivo Projeto_Integrador\testes\evidencias\execucao_assistida_2026-11-22\base_execucao.csv
+Codigo de saida: 0
+
+ENTRADAS ENVIADAS, EM ORDEM (linha vazia identificada):
+1: 6
+2: 0
+
+SAIDA REAL DO PROGRAMA:
+Arquivo de dados: Projeto_Integrador\testes\evidencias\execucao_assistida_2026-11-22\base_execucao.csv
+3 solicitação(ões) carregada(s).
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: Informática: 2 solicitação(ões); total R$ 150,00
+Manutenção: 1 solicitação(ões); total R$ 82,00
+Administrativo: 0 solicitação(ões); total R$ 0,00
+
+=======================================
+ SISTEMA DE CONTROLE DE SOLICITAÇÕES
+=======================================
+1 - Cadastrar solicitação
+2 - Listar solicitações
+3 - Buscar solicitação
+4 - Ordenar solicitações
+5 - Gerar relatório
+6 - Relatório por categoria
+7 - Atualizar status
+8 - Salvar dados
+9 - Carregar dados
+0 - Sair
+
+Escolha uma opção: Programa encerrado. As alterações confirmadas foram salvas.

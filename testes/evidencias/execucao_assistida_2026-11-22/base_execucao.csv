@@ -1,0 +1,4 @@
+codigo;data;tipo;descricao;prioridade;status;valor
+30;2026-11-21;Informática;Instalar impressora no setor;Alta;Concluído;150.00
+10;2026-11-20;Manutenção;Trocar lâmpada da sala;Baixa;Concluído;82.00
+20;2026-11-19;Informática;Revisar conexão do ambiente;Média;Em andamento;0.00

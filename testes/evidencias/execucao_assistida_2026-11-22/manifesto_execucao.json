@@ -1,0 +1,62 @@
+{
+  "data_contexto": "2026-11-22",
+  "inicio_execucao": "2026-11-22T17:59:50-03:00",
+  "python": "Python 3.13.3",
+  "executor": "Assistente, subprocessos locais em cópia do CSV do usuário",
+  "origem_csv": "Projeto_Integrador\\testes\\base_manual_01.csv",
+  "sha256_original": "c83566619427a708dae5a0d67dea310779e0455324500f9427366acb44109cb7",
+  "original_preservado": true,
+  "sistema_sha256": "045713b41842cdfa75ae28191c84088f5c2d3adbe53636cc8b1e3d37fb92698d",
+  "base_execucao": "testes/evidencias/execucao_assistida_2026-11-22/base_execucao.csv",
+  "ajuste_cenario": "Valor do código 10: 82.00, escolha explicitamente confirmada pelo usuário.",
+  "total": "232.00",
+  "media": "77.33",
+  "resultados": {
+    "CT15": {
+      "obtido": "Visualização decrescente: 30, 20, 10. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT15_CT16_ordenacao_e_lista.txt"
+    },
+    "CT16": {
+      "obtido": "Listagem posterior na mesma sessão: 30, 10, 20; ordem original preservada. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT15_CT16_ordenacao_e_lista.txt"
+    },
+    "CT17": {
+      "obtido": "3 solicitações; cada status e prioridade: 1; soma R$ 232,00; média R$ 77,33; maior R$ 150,00; menor R$ 0,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT17_relatorio_geral.txt"
+    },
+    "CT18": {
+      "obtido": "Informática: 2 / R$ 150,00; Manutenção: 1 / R$ 82,00; Administrativo: 0 / R$ 0,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT18_relatorio_categoria.txt"
+    },
+    "CT19": {
+      "obtido": "Mensagem de dados salvos. CSV conferido: cabeçalho de sete campos e três registros completos, datas ISO e valores decimais com ponto. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT19_salvar.txt; testes/evidencias/execucao_assistida_2026-11-22/CT19_base_salva.csv"
+    },
+    "CT20": {
+      "obtido": "Novo processo recuperou os três registros, com todos os campos preservados; ordem 30, 10, 20. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT20_reinicio_e_recuperacao.txt"
+    },
+    "CT21": {
+      "obtido": "Duas recargas na mesma sessão informaram três registros; listagem sem duplicação. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT21_recarga_sem_duplicacao.txt"
+    },
+    "CT22": {
+      "obtido": "Código 30 atualizado para Concluído e recuperado assim em novo processo. Pendentes 0, em andamento 1, concluídos 2; soma R$ 232,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT22a_status_e_relatorio.txt; testes/evidencias/execucao_assistida_2026-11-22/CT22b_status_apos_reinicio.txt"
+    },
+    "CT23": {
+      "obtido": "Entradas x e Enter vazio rejeitadas; menu permaneceu ativo; opção 0 encerrou normalmente. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.",
+      "situacao": "Aprovado",
+      "evidencia": "testes/evidencias/execucao_assistida_2026-11-22/CT23_menu_invalido_e_saida.txt"
+    }
+  },
+  "captura_CT02a": "testes/evidencias/manuais/CT02a_relatorio_vazio_recebido.png"
+}
