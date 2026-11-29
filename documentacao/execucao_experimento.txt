@@ -1,0 +1,57 @@
+EXECUÇÃO REAL ASSISTIDA — FASE 4
+Comando: python experimento.py
+Código de saída: 0
+
+FASE 4 — EXPERIMENTO DE BUSCAS
+
+PROTOCOLO EXECUTADO
+random.seed(42) chamado uma vez; tamanhos 100, 1.000 e 10.000, nessa ordem.
+Em cada tamanho: gerar a base crescente; embaralhar uma cópia com shuffle;
+sortear 100 códigos presentes com random.sample, sem reposição;
+pesquisar os mesmos alvos, na mesma ordem, nos dois algoritmos.
+Uma comparação significa um código examinado (sondagem).
+
+RESULTADOS REAIS — MÉDIA DE SONDAGENS POR PESQUISA
+Registros | Sequencial | Binária
+100 | 50,50 | 5,80
+1000 | 493,60 | 9,09
+10000 | 5.345,90 | 12,28
+
+INTERPRETAÇÃO
+Com 100 registros, a média sequencial foi 8,71 vezes a média binária.
+Com 1000 registros, a média sequencial foi 54,30 vezes a média binária.
+Com 10000 registros, a média sequencial foi 435,33 vezes a média binária.
+Da base de 100 para 10.000 registros, a média sequencial cresceu 105,86 vezes; a binária, 2,12 vezes.
+A busca sequencial percorre elementos até localizar o alvo: pior caso O(n).
+A binária descarta parte do intervalo a cada sondagem: pior caso O(log n),
+desde que a chave já esteja ordenada. Sem essa ordem, descartar uma metade
+não garante que ela não contenha o código procurado.
+
+ORDENAÇÃO E ESCOPO DA MEDIDA
+A base binária foi gerada diretamente em ordem crescente.
+O custo de ordenar, de copiar e de gerar os dados não entra nas sondagens.
+No sistema interativo, Insertion Sort prepara uma cópia a cada busca binária.
+Seu pior caso é O(n²), e a cópia também demanda memória O(n).
+Assim, menos sondagens não prova menor tempo total de uma consulta do menu.
+Reutilizar uma base ordenada entre consultas seria uma melhoria futura.
+
+LIMITAÇÕES
+Somente buscas bem-sucedidas; ausência foi tratada nos testes funcionais.
+Na base de 100 registros, todos os códigos foram consultados; nas demais,
+somente 100 códigos de cada conjunto. A amostragem é sem reposição.
+Usou-se uma semente e uma amostra por tamanho; não há análise inferencial,
+intervalos de confiança nem medição de tempo neste experimento.
+A reprodução foi verificada na versão de Python registrada nos metadados.
+Os números aleatórios de alto nível devem ser conferidos ao trocar a versão.
+Dados sintéticos: nenhuma solicitação real ou base manual foi utilizada.
+
+ARQUIVOS PARA AUDITORIA
+resultados_experimento.csv: as três médias por algoritmo.
+detalhes_experimento.csv: 300 consultas, cada uma contendo os dois resultados.
+metadados_experimento.json: ambiente, semente, totais, alvos, ordem e hashes.
+grafico_comparacoes.png e .svg: visualização dos resultados observados.
+
+Execução e análise produzidas com assistência de IA. O grupo deverá
+compreender e revisar o método e declarar o uso efetivo na documentação.
+
+Resultados salvos em: Projeto_Integrador\documentacao

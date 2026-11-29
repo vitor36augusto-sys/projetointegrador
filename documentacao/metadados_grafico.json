@@ -1,0 +1,8 @@
+{
+  "ferramenta": "Matplotlib",
+  "versao": "3.11.2",
+  "python_grafico": "3.12.14 (main, Aug 25 2026, 14:01:42) [MSC v.1944 64 bit (AMD64)]",
+  "fonte_dados": "resultados_experimento.csv",
+  "escalas": "Eixo principal linear iniciado em zero; painel separado amplia a busca binaria.",
+  "comparacoes": "Uma sondagem equivale a um codigo examinado."
+}

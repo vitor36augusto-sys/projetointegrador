@@ -1,0 +1,66 @@
+RELATÓRIOS E VALIDAÇÃO FUNCIONAL — FASE 3
+Projeto Integrador — Laboratório de Programação — UNISA 2026
+Data de referência: 2026-11-22
+Ambiente: Python 3.13.3 no Windows
+
+BASE UTILIZADA
+30 — Informática — Alta — Pendente — R$ 150,00
+10 — Manutenção — Baixa — Concluído — R$ 82,00
+20 — Informática — Média — Em andamento — R$ 0,00
+
+O valor de R$ 82,00 foi escolhido e confirmado pelo usuário.
+O roteiro inicial previa R$ 80,50; as expectativas foram atualizadas para refletir a escolha, sem alterar o CSV original.
+
+RELATÓRIO GERAL — ANTES DO TESTE DE STATUS
+Total de solicitações: 3
+Pendente: 1
+Em andamento: 1
+Concluído: 1
+Prioridade baixa: 1
+Prioridade média: 1
+Prioridade alta: 1
+Soma dos valores: R$ 232,00
+Média dos valores: R$ 77,33
+Maior valor: R$ 150,00
+Menor valor: R$ 0,00
+
+RELATÓRIO POR CATEGORIA
+Informática: 2 solicitação(ões); total R$ 150,00
+Manutenção: 1 solicitação(ões); total R$ 82,00
+Administrativo: 0 solicitação(ões); total R$ 0,00
+
+RELATÓRIO APÓS ATUALIZAR O CÓDIGO 30 NA CÓPIA DE TESTE
+Total de solicitações: 3
+Pendente: 0
+Em andamento: 1
+Concluído: 2
+Prioridade baixa: 1
+Prioridade média: 1
+Prioridade alta: 1
+Soma dos valores: R$ 232,00
+Média dos valores: R$ 77,33
+Maior valor: R$ 150,00
+Menor valor: R$ 0,00
+
+RESULTADOS DOS CASOS EXECUTADOS PELO ASSISTENTE
+CT15: Aprovado — Visualização decrescente: 30, 20, 10. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT16: Aprovado — Listagem posterior na mesma sessão: 30, 10, 20; ordem original preservada. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT17: Aprovado — 3 solicitações; cada status e prioridade: 1; soma R$ 232,00; média R$ 77,33; maior R$ 150,00; menor R$ 0,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT18: Aprovado — Informática: 2 / R$ 150,00; Manutenção: 1 / R$ 82,00; Administrativo: 0 / R$ 0,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT19: Aprovado — Mensagem de dados salvos. CSV conferido: cabeçalho de sete campos e três registros completos, datas ISO e valores decimais com ponto. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT20: Aprovado — Novo processo recuperou os três registros, com todos os campos preservados; ordem 30, 10, 20. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT21: Aprovado — Duas recargas na mesma sessão informaram três registros; listagem sem duplicação. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT22: Aprovado — Código 30 atualizado para Concluído e recuperado assim em novo processo. Pendentes 0, em andamento 1, concluídos 2; soma R$ 232,00. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+CT23: Aprovado — Entradas x e Enter vazio rejeitadas; menu permaneceu ativo; opção 0 encerrou normalmente. Execução assistida em cópia da base; valor 82 confirmado pelo usuário.
+
+ORIGEM E LIMITES DAS EVIDÊNCIAS
+CT00 a CT14: resultados confirmados pelo usuário ao longo da conversa; CT02a também possui uma imagem enviada.
+CT15 a CT23: executados agora pelo assistente em processos Python locais independentes, usando cópia da base real.
+As evidências novas são transcrições textuais de execução e arquivos CSV. Não são capturas de tela e não foram atribuídas ao grupo.
+O programa aberto e o CSV original não foram alterados por estes testes.
+A mudança de status ocorreu somente na cópia base_execucao.csv.
+O experimento de desempenho da Fase 4 não foi executado.
+
+PASTA DAS SAÍDAS REAIS
+Projeto_Integrador\testes\evidencias\execucao_assistida_2026-11-22
+SHA-256 da base original preservada: c83566619427a708dae5a0d67dea310779e0455324500f9427366acb44109cb7

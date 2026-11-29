@@ -1,0 +1,22 @@
+{
+  "execucoes_completas": 2,
+  "resultados_reproduzidos": true,
+  "arquivos_csv_identicos": [
+    "resultados_experimento.csv",
+    "detalhes_experimento.csv"
+  ],
+  "consultas_pareadas": 300,
+  "execucoes_busca_por_experimento": 600,
+  "recalculo_medias_a_partir_detalhes": "Conferido para todos os tamanhos e algoritmos",
+  "conjuntos_e_alvos_identicos": true,
+  "bases_manuais_preservadas": true,
+  "sha256_bases_antes_depois": {
+    "Projeto_Integrador\\solicitacoes.csv": "fd55083c21ebe4a71ce3128e728b293d2fdccc60c1e1c60f9de2f825463bb7f6",
+    "Projeto_Integrador\\testes\\base_manual_01.csv": "c83566619427a708dae5a0d67dea310779e0455324500f9427366acb44109cb7"
+  },
+  "ambiente_python": "3.13.3 (tags/v3.13.3:6280bb5, Apr  8 2025, 14:47:33) [MSC v.1943 64 bit (AMD64)]",
+  "sha256_csv_resumo": "054ff66d3d15fe2303f3264212e996c54909d826bd15c563686811f6e9bdc8a6",
+  "sha256_csv_detalhes": "fd9f19ec926b2dbaf8ec103406452bc5ba798d674be02295328d08d75bc4b071",
+  "grafico_gerado_e_conferido_visualmente": true,
+  "planilha_exportada_e_conferida_visualmente": true
+}
