@@ -1,0 +1,33 @@
+REVISÃO FINAL AUTOMATIZADA — 22/11/2026
+Executada pelo assistente no ambiente local. Não é uma execução manual dos integrantes.
+Comando: python -m unittest discover -s testes -v
+Ambiente: Python 3.13.3
+Código de saída: 0
+
+test_buscas_encontram_muitos_alvos_e_ausencias (test_integracao.Algoritmos.test_buscas_encontram_muitos_alvos_e_ausencias) ... ok
+test_buscas_vazias (test_integracao.Algoritmos.test_buscas_vazias) ... ok
+test_contadores_em_exemplo_manual (test_integracao.Algoritmos.test_contadores_em_exemplo_manual) ... ok
+test_ordenacao_nos_dois_sentidos_e_copia (test_integracao.Algoritmos.test_ordenacao_nos_dois_sentidos_e_copia) ... ok
+test_prioridade_datas_valores_e_empates (test_integracao.Algoritmos.test_prioridade_datas_valores_e_empates) ... ok
+test_cadastro_csv_reinicio_tipos_e_aspas (test_integracao.Integracao.test_cadastro_csv_reinicio_tipos_e_aspas) ... ok
+test_campos_invalidos_sao_rejeitados (test_integracao.Integracao.test_campos_invalidos_sao_rejeitados) ... ok
+test_carregar_duas_vezes_nao_duplica (test_integracao.Integracao.test_carregar_duas_vezes_nao_duplica) ... ok
+test_centavos_preservados_em_totais_grandes (test_integracao.Integracao.test_centavos_preservados_em_totais_grandes) ... ok
+test_csv_ausente_em_carga_manual_gera_erro (test_integracao.Integracao.test_csv_ausente_em_carga_manual_gera_erro) ... ok
+test_csv_com_bom_e_header_sem_registros (test_integracao.Integracao.test_csv_com_bom_e_header_sem_registros) ... ok
+test_csv_invalido_rejeitado_sem_apagar_arquivo (test_integracao.Integracao.test_csv_invalido_rejeitado_sem_apagar_arquivo) ... ok
+test_duplicado_nao_altera_lista_nem_arquivo (test_integracao.Integracao.test_duplicado_nao_altera_lista_nem_arquivo) ... ok
+test_falha_na_gravacao_nao_confirma_cadastro (test_integracao.Integracao.test_falha_na_gravacao_nao_confirma_cadastro) ... ok
+test_falha_na_gravacao_nao_confirma_status (test_integracao.Integracao.test_falha_na_gravacao_nao_confirma_status) ... ok
+test_fluxo_terminal_e_recuperacao_em_outro_processo (test_integracao.Integracao.test_fluxo_terminal_e_recuperacao_em_outro_processo) ... ok
+test_inicializacao_invalida_nao_sobrescreve (test_integracao.Integracao.test_inicializacao_invalida_nao_sobrescreve) ... ok
+test_primeira_execucao_cria_csv_vazio (test_integracao.Integracao.test_primeira_execucao_cria_csv_vazio) ... ok
+test_relatorio_com_valores_conhecidos (test_integracao.Integracao.test_relatorio_com_valores_conhecidos) ... ok
+test_relatorio_vazio (test_integracao.Integracao.test_relatorio_vazio) ... ok
+test_status_e_persistencia (test_integracao.Integracao.test_status_e_persistencia) ... ok
+test_valores_monetarios_validos_e_invalidos (test_integracao.Integracao.test_valores_monetarios_validos_e_invalidos) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 5.812s
+
+OK
