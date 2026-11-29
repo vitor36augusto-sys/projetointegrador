@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.solicitacoes_*.tmp
+.venv/
+venv/
+minhas_solicitacoes.csv
+pratica.csv

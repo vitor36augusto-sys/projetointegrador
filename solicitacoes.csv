@@ -1,0 +1,7 @@
+codigo;data;tipo;descricao;prioridade;status;valor
+104;2026-11-20;Informática;Configurar impressora do setor fictício;Média;Pendente;150.00
+101;2026-11-18;Manutenção;Trocar lâmpadas da sala de treinamento fictícia;Alta;Em andamento;80.50
+106;2026-11-21;Administrativo;Emitir comprovante interno de exemplo;Baixa;Concluído;0.00
+102;2026-11-19;Informática;Revisar conexão de rede do ambiente fictício;Alta;Concluído;220.00
+105;2026-11-21;Manutenção;Ajustar fechadura do almoxarifado fictício;Média;Pendente;60.00
+103;2026-11-20;Administrativo;Organizar materiais de treinamento fictício;Baixa;Em andamento;39.50
