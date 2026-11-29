@@ -1,0 +1,3 @@
+CT02a_relatorio_vazio_recebido.png e a captura real enviada pelo usuario.
+Outras capturas manuais nao recebidas permanecem sem conferencia.
+As execucoes assistidas foram registradas como TXT e CSV em pasta propria.
